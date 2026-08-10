@@ -14,7 +14,7 @@
   <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js" defer></script>
   
   <!-- Core Logic -->
-  <script src="app.js?v=3.17" defer></script>
+  <script src="app.js?v=3.18" defer></script>
 </head>
 <body>
 
@@ -46,7 +46,7 @@
             <span class="logo-text">商品情報検索</span>
             <span class="logo-tag">社内用</span>
           </div>
-          <span style="font-size: 10px; color: var(--color-text-gray); display: block; margin-top: 1px;">Store Assist System v3.17</span>
+          <span style="font-size: 10px; color: var(--color-text-gray); display: block; margin-top: 1px;">Store Assist System v3.18</span>
         </div>
       </div>
       <div style="display: flex; gap: 8px;">
@@ -184,15 +184,13 @@
           </div>
           <h1 class="detail-title" id="detailTitle">ロード中...</h1>
           
-          <div class="detail-price-row" style="display: flex; justify-content: space-between; align-items: flex-end; width: 100%;">
-            <div style="display: flex; align-items: baseline; gap: 4px;">
-              <span class="detail-price-symbol">税込</span>
-              <span class="detail-price-val" id="detailPriceVal">-</span>
-              <span class="detail-price-tax">円</span>
-            </div>
-            <div id="detailPriceJan" style="display: none; align-self: flex-end; margin-bottom: -4px;">
-              <!-- Dynamic barcode SVG is rendered here -->
-            </div>
+          <div class="detail-price-row">
+            <span class="detail-price-symbol">税込</span>
+            <span class="detail-price-val" id="detailPriceVal">-</span>
+            <span class="detail-price-tax">円</span>
+          </div>
+          <div id="detailPriceJan" style="display: none; width: 100%; margin-top: 14px;">
+            <!-- Dynamic barcode SVG is rendered here -->
           </div>
         </div>
       </div>

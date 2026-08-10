@@ -1058,11 +1058,11 @@ function drawEANBarcode(code) {
   }
   
   const moduleWidth = 1.6;
-  const height = 32;
+  const height = 42;
   const textHeight = 12;
   const totalWidth = bin.length * moduleWidth;
   
-  let svg = `<svg width="${totalWidth + 12}" height="${height + textHeight + 4}" viewBox="0 0 ${totalWidth + 12} ${height + textHeight + 4}" xmlns="http://www.w3.org/2000/svg" style="background:#ffffff; padding: 4px; border-radius: 4px; display: block;">`;
+  let svg = `<svg width="100%" height="auto" viewBox="0 0 ${totalWidth + 12} ${height + textHeight + 4}" xmlns="http://www.w3.org/2000/svg" style="background:#ffffff; padding: 12px 16px; border-radius: 6px; display: block; box-sizing: border-box; max-width: 100%;">`;
   
   let x = 6;
   for (let i = 0; i < bin.length; i++) {
